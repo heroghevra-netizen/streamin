@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>streamin</title>
+    <link rel="stylesheet" href="index_style.css">
+</head>
+<body>
+
+    <header class="head">
+        <a class="web-header" href="index.html"><h1>StreamIn</h1></a>
+    </header>
+    <div class="title"><h2 id="content-title"></h2></div>
+    <main class="watch-page">
+
+        <section class="player-area">
+            <!-- Video player -->
+             <video id="video-player" controls muted poster="" preload="metadata">
+                        <source type="video/mp4">
+                        <!-- <source type="video/mkv"> -->
+                        Your browser does not support the video tag.
+                    </video>
+        </section>
+
+        <section class="episode-list">
+            <!-- Episode buttons -->
+                <ol id="episode-buttons"></ol>
+            </section>
+
+        <section class="content-details">
+            <!-- Content information -->
+                    <div class="content-items">
+                        <p id="content-year"> </p>
+                        <p id="content-duration"></p>
+                        <p id="content-genre"> </p>
+                        <p id="content-rating"></p>
+                    </div>
+                    <div class="content-info">
+                        <h2>Description</h2>
+                        <p id="content-description"></p>
+                    </div>  
+        </section>
+
+    </main>
+
+    <script src="watch_js.js" defer></script>
+</body>
+</html>

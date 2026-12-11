@@ -1,0 +1,393 @@
+/* 1. UNIVERSAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0B0F14;
+    color: #F8FAFC;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    /* Keep vertical scrolling on the whole document. */
+}
+
+/* 2. COMMON HEADER */
+.head {
+    width: 100%;
+    padding: 15px 12px;
+    background-color: #111827;
+    text-align: center;
+    font-family: Algerian, Arial, sans-serif;
+    letter-spacing: 5px;
+    border-bottom: 2px solid #8B5CF6;
+}
+
+.web-header {
+    display: inline-block;
+    color: #F8FAFC;
+    text-decoration: none;
+}
+.web-header:hover{
+    color: #A78BFA;
+    transition:  color 0.2s ease;
+    text-decoration: underline;
+}
+
+.web-header h1 {
+    font-size: clamp(24px, 4vw, 34px);
+}
+
+/* 3. HOME PAGE - NAVIGATION */
+.nav-bar {
+    width: 100%;
+    padding: 10px 20px;
+    background-color: #151B29;
+    border-bottom: 1px solid #2A3445;
+}
+
+.nav-bar ul {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-bar a {
+    display: block;
+    padding: 4px 0;
+    color: #F8FAFC;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+    
+}
+
+.nav-bar a:hover,
+.nav-bar a:focus-visible {
+    color: #A78BFA;
+    transition:  color 0.2s ease;
+}
+
+/* 4. HOME PAGE - SECTION TITLES */
+.title {
+    width: 100%;
+    padding: 10px;
+    background-color: #1B2433;
+    color: #F8FAFC;
+    text-align: center;
+    border-top: 2px solid #8B5CF6;
+    border-bottom: 2px solid #8B5CF6;
+}
+
+.title h1 {
+    font-size: clamp(20px, 3vw, 28px);
+}
+
+/* 5. HOME PAGE - VIDEO CARDS */
+.hero-section {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+}
+
+.video-cardes {
+    min-width: 0;
+    width: 100%;
+    padding: 10px;
+    background-color: #111827;
+    border: 1px solid #2A3445;
+    border-radius: 10px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.video-cardes a {
+    display: block;
+    height: 100%;
+    color: #F8FAFC;
+    text-decoration: none;
+}
+
+.video-cardes img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.video-cardes h2 {
+    margin-top: 10px;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.video-cardes p {
+    margin-top: 6px;
+    color: #AAB4C3;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.video-cardes:hover {
+    transform: translateY(-5px);
+    border-color: #8B5CF6;
+}
+
+/* Visible keyboard focus for card links */
+.video-cardes a:focus-visible {
+    outline: 2px solid #A78BFA;
+    outline-offset: 4px;
+    border-radius: 8px;
+}
+
+/* 6. WATCH PAGE - MAIN LAYOUT */
+.watch-page {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    padding: 15px;
+}
+
+/* 7. WATCH PAGE - VIDEO PLAYER */
+.player-area {
+    width: 100%;
+    min-width: 0;
+}
+
+.player-area video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background-color: #000;
+    border: 1px solid #2A3445;
+    border-radius: 10px;
+}
+
+/* 8. WATCH PAGE - EPISODE LIST */
+.episode-list {
+    width: 100%;
+    padding: 20px;
+    background-color: #111827;
+    border: 1px solid #2A3445;
+    border-radius: 10px;
+}
+
+
+.episode-list ol {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.episode-list li {
+    min-width: 0;
+}
+
+.episode-list button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #1B2433;
+    color: #F8FAFC;
+    border: 1px solid #2A3445;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.episode-list button:hover {
+    background-color: #8B5CF6;
+    border-color: #8B5CF6;
+    color: #FFFFFF;
+}
+
+.episode-list button:focus-visible {
+    outline: 2px solid #A78BFA;
+    outline-offset: 3px;
+}
+
+.episode-list button:disabled {
+    background-color: #151B29;
+    color: #94A3B8;
+    border-color: #334155;
+    cursor: not-allowed;
+    opacity: 1;
+}
+.episode-list button.active,
+.episode-list button[aria-pressed="true"] {
+    background-color: #8B5CF6;
+    border-color: #8B5CF6;
+    color: #FFFFFF;
+}
+
+/* 9. WATCH PAGE - CONTENT DETAILS */
+.content-details {
+    width: 100%;
+    padding: 15px;
+    background-color: #111827;
+    border: 1px solid #2A3445;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* Metadata remains bold, without forcing the full discussion to be bold. */
+.content-items {
+    display: block;
+    margin-bottom: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.content-items p {
+    margin-bottom: 6px;
+}
+
+.content-info h2 {
+    margin-bottom: 8px;
+    color: #A78BFA;
+    font-size: 21px;
+}
+
+.content-info p {
+    font-weight: bold;
+    line-height: 1.8;
+    overflow-wrap: break-word;
+}
+
+.error-message {
+    text-align: center;
+    padding: 60px 20px;
+    color: #F8FAFC;
+}
+
+.error-message h1 {
+    color: #A78BFA;
+    margin-bottom: 15px;
+}
+
+.error-message p {
+    margin-bottom: 20px;
+}
+
+.error-message a {
+    color: #A78BFA;
+    text-decoration: none;
+}
+/* 10. TABLET */
+@media (max-width: 768px) {
+    .hero-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .nav-bar {
+        padding: 10px;
+    }
+
+    .nav-bar ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .watch-page {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .episode-list {
+        padding: 10px;
+    }
+
+    .episode-list ol {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .episode-list button {
+        padding: 10px 6px;
+        font-size: 12px;
+    }
+
+    .content-details {
+        padding: 12px;
+    }
+}
+
+/* 11. MOBILE */
+@media (max-width: 480px) {
+    .head {
+        padding: 12px 8px;
+        letter-spacing: 3px;
+    }
+
+    .hero-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .video-cardes {
+        padding: 7px;
+    }
+
+    .video-cardes h2 {
+        font-size: 15px;
+    }
+
+    .video-cardes p {
+        font-size: 11px;
+    }
+
+    .episode-list ol {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
+    }
+
+    .episode-list button {
+        padding: 9px 4px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .content-details {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .content-info h2 {
+        font-size: 19px;
+    }
+
+    .content-info span {
+        font-size: 14px;
+    }
+}
